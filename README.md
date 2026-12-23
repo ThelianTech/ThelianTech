@@ -35,6 +35,29 @@ Ultimately, my goal is to establish my own independent software and game develop
 ### 📂 Notable Software Projects
 
 <details>
+<summary>BlueprintStack <img src="https://img.shields.io/badge/status-v1.0.0%20Private%20Release-blue.svg" alt="Development Status" height="15"></summary>
+
+**Description:**
+BlueprintStack is a software development framework I developed to improve how I organize, plan, develop, and maintain my software projects while incorporating AI throughout the development process. The idea behind BlueprintStack was to establish a common foundation that I could carry forward into each of my projects without having to reestablish my development practices, engineering standards, and AI agent instructions every time I started a new project.
+
+Although initially developed for my own projects under ThelianTech, the framework was designed to be adaptable to different types of software projects, development environments, and AI coding agents. I intend to continue developing the framework as I utilize it throughout my own projects, with the possibility of eventually making it available to other developers.
+
+**Technical Overview:**
+- Supports five software development categories: desktop applications, web applications, standalone game development, game modding, and development utilities
+- Includes a library of 35 reusable AI agent skills covering various aspects of software development and project maintenance
+- Shared engineering standards, development procedures, project templates, and technical references
+- Project initialization and integration workflows for both new and existing repositories
+- Independent project organization and documentation within single-project and multi-project repositories
+- Project documentation and development records designed to maintain continuity between independent AI agent sessions
+- Defined responsibilities between human developers and AI agents throughout the software development lifecycle
+- PowerShell-based recovery utilities for preserving existing work and supporting controlled restoration
+- Automated testing of framework resources, initialization workflows, recovery utilities, and operational boundaries
+- Tested through practical project initialization, software implementation, continued development, and maintenance exercises
+- Repository: Private
+
+</details>
+
+<details>
 <summary>CalradiaForge <img src="https://img.shields.io/badge/status-v0.14.0%20Beta%20Release-blue.svg" alt="Beta Status" height="15"></summary>
 
 **Description:**
@@ -117,28 +140,6 @@ A custom visible source software licensing framework designed to provide control
 
 </details>
 
-<details>
-<summary>ThelianTech Software Development Workflow Framework <img src="https://img.shields.io/badge/status-Concept%20Planning-orange.svg" alt="Development Status" height="15"></summary>
-
-**Description:**
-A generalized software development workflow and governance framework designed to standardize human-led and AI-assisted software engineering across multiple development ecosystems. The framework establishes a reusable architectural foundation for project planning, implementation, verification, documentation, and lifecycle management while preserving project-specific autonomy and human decision-making authority.
-
-**Technical Overview:**
-- Universal development workflow with adaptive, risk-proportionate planning and execution requirements
-- Hierarchical work decomposition: Project → Milestone → Feature/Work Package → Task → Subtask
-- Modular standards architecture supporting desktop applications, web applications, standalone game development, game modding, and development utilities
-- Centralized standards inheritance with project-specific specialization and configuration
-- Reusable AI skill, procedure, and reference architecture with controlled revision management and project-level adoption
-- Explicit AI authorization boundaries, least-privilege execution, and human-controlled decision-making
-- Structured verification, validation, acceptance criteria, and implementation checkpoints
-- Repository governance, change management, snapshot preservation, and controlled rollback procedures
-- Human-exclusive final pull request approval and merge authority
-- Architectural decision records, requirements traceability, and formal decision-locking mechanisms
-- Project-specific workflow ownership with controlled promotion of reusable capabilities into shared libraries
-- Separation of conceptual planning, technical specification, implementation, and independent verification
-- Currently undergoing architectural refinement, conceptual planning, and specification development prior to implementation
-
-</details>
 
 #### Other Future projects: 
 - OniForge an Oxygen Not Included Production/Colony planner Desktop Companion Application
